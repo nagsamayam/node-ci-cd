@@ -1,0 +1,29 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Env
+.env
+
+# Logs
+logs
+*.log
+*.pid
+*.seed
+*.tgz
+
+# Docker
+docker-compose.override.yml
+docker-data/
+
+# Editor / OS files
+.DS_Store
+.idea
+.vscode
+*.swp
+
+# keys
+**/*.pem
+
